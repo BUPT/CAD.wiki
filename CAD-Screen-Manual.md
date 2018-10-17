@@ -57,3 +57,12 @@
 #### Chromecast
 
 连接于chromecast的同一wifi，打开chromecast浏览器，选择投射至大屏即可
+
+1. Wifi
+    1. SSID: CAD-Screen
+    1. Password: chromecast
+2. Chromecast无线投屏
+    1. 连接接CAD-Screen Wifi网络
+    1. 打开 Chrome 浏览器
+    1. Chrome浏览器菜单中，选择 Cast
+等待 Chrome 找到 CAD-Screen 屏幕，选择 Tab 或 Desktop 进行投射即可
