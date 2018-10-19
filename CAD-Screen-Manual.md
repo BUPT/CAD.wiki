@@ -63,7 +63,7 @@
     1. Password: `chromecast`
     1. [登录校园网](http://10.3.8.211/)
 2. Chromecast无线投屏
-    1. 连接接CAD-Screen Wifi网络
+    1. 连接接`CAD-Screen` Wifi网络
     1. 打开 Chrome 浏览器
     1. Chrome浏览器菜单中，选择 Cast
 等待 Chrome 找到 CAD-Screen 屏幕，选择 Tab 或 Desktop 进行投射即可
