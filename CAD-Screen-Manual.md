@@ -56,11 +56,12 @@
 
 #### Chromecast
 
-连接于chromecast的同一wifi，打开chromecast浏览器，选择投射至大屏即可
+连接于chromecast的同一wifi，登录校园网，打开chromecast浏览器，选择投射至大屏即可
 
 1. Wifi
-    1. SSID: CAD-Screen
-    1. Password: chromecast
+    1. SSID: `CAD-Screen`
+    1. Password: `chromecast`
+    1. [登录校园网](http://10.3.8.211/)
 2. Chromecast无线投屏
     1. 连接接CAD-Screen Wifi网络
     1. 打开 Chrome 浏览器
