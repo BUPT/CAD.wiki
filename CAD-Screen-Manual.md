@@ -1,7 +1,7 @@
-## Administrator
+## Administrators
 
-1. Administrator: 柴文俊
-1. Vice Administrator: 谭言信
+1. Administrator: @chaiwenjun000 柴文俊
+1. Vice Administrator: @tobytyx 谭言信
 
 ## 管理大屏幕
 
