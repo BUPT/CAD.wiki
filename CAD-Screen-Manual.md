@@ -1,6 +1,6 @@
 ## Administrator
 
-1. Administrator: To Be Hired
+1. Administrator: 柴文俊
 1. Vice Administrator: To Be Hired
 
 ## 管理大屏幕
