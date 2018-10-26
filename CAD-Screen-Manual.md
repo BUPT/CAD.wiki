@@ -1,3 +1,8 @@
+## Administrator
+
+1. Administrator: To Be Hired
+1. Vice Administrator: To Be Hired
+
 ## 管理大屏幕
 
 几点更新：
