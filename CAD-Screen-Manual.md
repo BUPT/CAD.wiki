@@ -71,6 +71,6 @@
     1. 连接接`CAD-Screen` Wifi网络
     1. 打开 Chrome 浏览器
     1. Chrome浏览器菜单中，选择 Cast
-    1. 等待 Chrome 找到 CAD-Screen 屏幕，选择对应菜单进行投射
+    1. 等待 Chrome 找到 `CAD-Screen` 屏幕，选择对应菜单进行投射
         1. 投射当前网页：选择 `Tab` 
         1. 投射整个电脑桌面：选择 `Desktop`
