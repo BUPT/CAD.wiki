@@ -1,7 +1,7 @@
 ## Administrator
 
 1. Administrator: 柴文俊
-1. Vice Administrator: To Be Hired
+1. Vice Administrator: 谭言信
 
 ## 管理大屏幕
 
