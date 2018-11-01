@@ -1,7 +1,7 @@
 ### Administrators:
 
-1. @dream1ucky Bo BI(毕秋波)
-2. TBH
+1. @dream1ucky (毕秋波)
+2. @HFatBird (韩鹏昊)
 
 ### How to use
 
