@@ -1,5 +1,5 @@
 Welcome to the awesome-cad wiki!
 
 * Manuals
-    - [[CAD-Screen Manual]]
+    - [[CAD Screen Manual]]
     - [[Wireless Router Manual]]
