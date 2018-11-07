@@ -33,7 +33,7 @@
 
 使用自带的投影器，安装相应驱动，按一下投影器即可投影
 
-[YeeShare说明文档](http://www.sh-crowning.com/YeeShare.pdf)
+YeeShare说明文档：[官网](http://www.sh-crowning.com/YeeShare.pdf) | [GitHub](https://github.com/BUPT/awesome-cad/releases/download/v0.0.1/YeeShare.pdf)
 
 #### 3 Chromecast
 
