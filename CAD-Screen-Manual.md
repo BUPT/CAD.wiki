@@ -1,7 +1,9 @@
-注意：正常使用时，请勿插拔任何设备房间内的电源、网络、信号线。如果有任何对设备的操作，请确保：
 
-1. 操作之前，和管理员进行备案；
-1. 操作之后，在离开前将所有设备恢复至使用之前状态，并确保工作正常；
+# 821大屏使用说明
+
+1. 使用设备的同学请在“签到表”写一下每次的使用记录
+2. 使用结束后请各位务必将设备、线、桌椅恢复原位（不可以对设备进行任何调整，除非和管理员备案），带来的垃圾物请及时带出会议室
+3. 使用结束后，直接将电源盒中所有开关拉下来即可。
 
 ## Administrators
 
@@ -11,31 +13,36 @@
 ## 操作步骤
 #### 第一步、打开电源
 
-    在右侧盒子中，推上去总开关、大屏、西区（此时应听到下面机器在运行的声音）。
-    Ps:如果大屏不亮则检查822门口左边电源、下方机器开关。
+在右侧电源盒子中，推上去总开关、大屏、西区（此时应听到下面机器嗡嗡的运行声音）。
+> PS: 1. 如果大屏不亮则检查821门口左边电源盒子，推上去“西墙”。
+      2. 如果大屏亮但是没信号，请检查下面机器的开关是否打开(打开会听到嗡嗡响)。
+
+<p align="left">
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-power.png" alt="Sample"  width="300" >
+</p>
 
 #### 第二步、使用切换器切换投影方式
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-hdmiswitch.jpg" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-hdmiswitch.png" alt="Sample"  width="300" >
 </p>
 
-1. 按下切换器右侧的 [POWER] 按钮，红灯亮（3秒左右大屏幕即有信号）
-1. 按下切换器左侧的 [SELECT] 切换三路信号源，分别是：
-    1. 有线投影（即地上的HDMI线）（需要先连上电脑才能切换）
+1. 按下切换器右侧的 “POWER” 按钮，红灯亮（3秒左右大屏幕即有信号）
+1. 按下切换器左侧的 “SELECT” 切换三路信号源，分别是：
+    1. 有线投影（即地上的HDMI线）（需要先连上电脑，**推荐**）
     1. YeeShare无线投影系统
-    1. Chromecast（推荐）
+    1. Chromecast
 
 #### 切换后的效果
 1. 有线投影（HDMI线，需要先连上电脑才可切换到这一源）
 2. YeeShare无线投影系统
 
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-yeeshare.jpg" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-yeeshare.jpg" alt="Sample"  width="300" >
 </p>
 
 3. Chromecast投影
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chromecast.jpg" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chromecast.jpg" alt="Sample"  width="300" >
 </p>
 
 #### Chromecast使用说明
@@ -55,13 +62,13 @@
 
 #### 步骤2图示如下
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome1.png" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome1.png" alt="Sample"  width="300" >
 </p>
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome2.png" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome2.png" alt="Sample"  width="300" >
 </p>
 <p align="left">
-    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome3.png" alt="Sample"  width="250" >
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chrome3.png" alt="Sample"  width="300" >
 </p>
 
 #### YeeShare无线投影系统
@@ -69,6 +76,11 @@
 使用自带的投影器，安装相应驱动，按一下投影器即可投影。
 [YeeShare说明文档](http://www.sh-crowning.com/YeeShare.pdf)
 
-### 劳烦各位在“签到表”写一下每次的使用记录
+#### 辅助设备清单
+1. 定时器
+1. 翻页笔
+1. 指星笔
+1. 新款mac用type-c转usb转接头
+1. HDMI转接头
 
-### 使用结束后请各位将设备、线、桌椅放回原位，带来的垃圾物请即使带出会议室
+待更新图示..
