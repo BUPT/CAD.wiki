@@ -83,12 +83,22 @@
 1. 新款mac用type-c转usb转接头
 1. HDMI转接头
 
-#### 其他
 
-音频设备已经接上了会议室4个音响设备。
+#### 音响、麦克风功放
+
+<p align="left">
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-amplifier.png" alt="Sample"  width="600" >
+</p>
+
+
+音频设备已经通过切换器接上了会议室4个音响设备。
+
 使用方法：
-1. 切换到信号1(HDMI线)，连接HDMI线的电脑，直接播放。
-2. 切换到信号3(Chromecast)，针对网页上的视频，可以直接选择投射到大屏幕，和生活中常用的投屏到电视机一个原理。
+1. 切换到信号1(HDMI线)，连接HDMI线的电脑，直接播放（如果还是电脑声音，自己电脑上声音输出切换成HDMI）。
+2. 切换到信号3(Chromecast)，针对网页上的视频、音频，可以直接选择投射到大屏幕，和生活中常用的投屏到电视机一个原理。
 
+<p align="left">
+    <img src="https://bupt.github.io/CAD/images/wiki/cad-screen-manual/cad-screen-wiki-chromecast-video1.png" alt="Sample"  width="600" >
+</p>
 
 
